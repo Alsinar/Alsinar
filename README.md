@@ -2,7 +2,7 @@
 
 ### **`Desenvolvedor FullStack`** | Fundador da **2point0 Developers**
 
-Sou **Gerson João Alsinar**, conhecido como **Alsinar**, desenvolvedor fullstack moçambicano apaixonado por **tecnologia, inovação e programação**.
+Sou **Gerson Alsinar**, conhecido como **Alsinar**, desenvolvedor fullstack moçambicano apaixonado por **tecnologia, inovação e programação**.
 
 Desde cedo me envolvi no desenvolvimento de software e hoje aplico essa paixão para criar soluções que realmente fazem a diferença. Tenho especial interesse por **backend, integrações com IA e tecnologias web modernas**.
 
